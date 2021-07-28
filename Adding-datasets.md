@@ -26,14 +26,14 @@ be unique), specify if it's going to be open or private and upload the
 images that it will contain. Qrater support `.png` and `.jpg` image
 files.
 
-![uploadMenu](../assets/upload.png?raw=true)
+![uploadMenu](images/upload.png?raw=true)
 
 Depending on the size of the upload, Qrater might complete the task in
 the background. A notification that your dataset was created with your
 selected privacy mode and a progress bar will both appear in the
 dashboard.
 
-![uploadProgress](../assets/upload_progress.png?raw=true)
+![uploadProgress](images/upload_progress.png?raw=true)
 
 There is a limit of uploads of 1 GB. If your dataset is big enough that
 the size of its images surpasses this limit you won't be able to upload
@@ -60,7 +60,7 @@ From the browser, under the "Datasets" dropdown menu, the "Load
 Dataset" link will redirect you to the form to load the available
 datasets in the system.
 
-![loadEmpty](../assets/load_menu_empty.png?raw=true)
+![loadEmpty](images/load_menu_empty.png?raw=true)
 
 If the rater (or the administrator if the users don't have access to Qrater's
 installation) has copied the images' directories to this location,
@@ -74,28 +74,28 @@ ls
 > MyPreloadedDataset    MyOtherDataset
 ```
 
-![loadOptions](../assets/load_menu_options.png?raw=true)
+![loadOptions](images/load_menu_options.png?raw=true)
 
 When selecting a dataset to load, a legend will appear telling you how many
 images the directory contains.
 
-![loadNumber](../assets/load.png?raw=true)
+![loadNumber](images/load.png?raw=true)
 
 Similarly to when uploading a new dataset, after loading the data from the menu,
 a notification saying that the dataset has been created and the progress of
 the loading will both appear in the dashboard.
 
-![loadProgress](../assets/load_progress.png?raw=true)
+![loadProgress](images/load_progress.png?raw=true)
 
 Sometimes, the images are themselves separated into distinct subdirectories to
 differentiate locations, cohorts, or other relevant information.
 
-![loadSubdirectoriesExample](../assets/load_subdirectories_example.png?raw=true)
+![loadSubdirectoriesExample](images/load_subdirectories_example.png?raw=true)
 
 Qrater will treat the parent directory under `datasets` as the whole dataset and
 will walk through all the subdirectories to read the available images.
 [This can be useful for later loading filtering information].
 
-![loadOther](../assets/load_other.png?raw=true)
+![loadOther](images/load_other.png?raw=true)
 
 
