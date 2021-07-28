@@ -32,7 +32,7 @@ Whether you have just finished registering yourself as a new rater and
 the application has redirected you or you are accessing this menu by the link
 on the upper right corner, you will get to the same **Log in** menu.
 
-![LogInMenu](images/regiter_after.png?raw=true)
+![LogInMenu](images/register_after.png?raw=true)
 
 At this point, just as every time you will log in in the future,
 you will need to put in the username and the password you chose for your
