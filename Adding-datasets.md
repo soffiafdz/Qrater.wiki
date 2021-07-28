@@ -41,6 +41,25 @@ all of its images in this menu. You can [add more images in the edit
 menu] at a later point or, if you have access, preload them from within
 `HOST`.
 
+## Private datasets
+
+When you will be working on a dataset that you don't want other raters to
+access, you have the option to upload your dataset as __private__.
+
+![uploadPrivate](images/upload_private.png?raw=true)
+
+NOTE: The uploaded images are still going to be saved into the repository
+where Qrater is contained. This means that **the administrator
+(and any user who have access to this location) will still be able to view
+those files.** Keep This in mind before loading sensible data. 
+
+This time the notification will state that the recently created dataset is __private__,
+and a special icon will appear next to its name.
+Only the creator will have access to view and rate these images.
+[You can add more allowed viewers in the edit menu].
+
+![uploadPrivateProgress](images/upload_private_progress.png?raw=true)
+
 # Preloading images
 
 If you are dealing with datasets big enough to excess the size limit of
@@ -52,8 +71,8 @@ where the Qrater repository is installed in `HOST`.
 Qrater will read and treat every subdirectory of the directory
 `datasets` as a potential dataset to be loaded.
 
-Due to Docker restrictions, these image files must be copied. Links and
-symlinks are extremely unreliable and probably will not be treated
+Note: Due to Docker restrictions, **these image files must be copied**.
+Links and symlinks are extremely unreliable and probably will not be treated
 correctly.
 
 From the browser, under the "Datasets" dropdown menu, the "Load
@@ -76,19 +95,9 @@ ls
 
 ![loadOptions](images/load_menu_options.png?raw=true)
 
-When selecting a dataset to load, a legend will appear telling you how many
-images the directory contains.
-
-![loadNumber](images/load.png?raw=true)
-
-Similarly to when uploading a new dataset, after loading the data from the menu,
-a notification saying that the dataset has been created and the progress of
-the loading will both appear in the dashboard.
-
-![loadProgress](images/load_progress.png?raw=true)
-
-Sometimes, the images are themselves separated into distinct subdirectories to
-differentiate locations, cohorts, or other relevant information.
+Sometimes, it is useful to have yout images separated into distinct;
+subdirectories to differentiate scanning locations, cohorts, sessions,
+or other relevant information.
 
 ![loadSubdirectoriesExample](images/load_subdirectories_example.png?raw=true)
 
@@ -98,4 +107,69 @@ will walk through all the subdirectories to read the available images.
 
 ![loadOther](images/load_other.png?raw=true)
 
+Similarly to when uploading a new dataset, after selecting a dataset from the menu,
+you will be redirected to the dashboard with a notification saying that the dataset
+has been created and the progress bar of the loading.
 
+![loadProgress](images/load_other_after.png?raw=true)
+
+## Private datasets
+
+By default, all loaded datasets will be created as __open__. 
+You can [change them to private in the edit menu].
+
+For security reasons, if other raters try to load a dataset that has been loaded as
+private, they will be shown a legend that the dataset has been already loaded and
+won't be allowed to continue.
+
+![loadPrivate](images/load_noaccess.png?raw=true)
+
+# Linking existing data
+
+Qrater was born due to the necessity of doing QC on literal hundreds of thousands of images.
+Although the SQL dataset and jQuery DataTables seems to be able to support this amount
+of data without crashing or being extremely slow.
+
+When dealing with these many images, uploading in separate batches is completely unreasonable.
+If you are loading your data to Qrater's `HOST` by copying it from an external drive or moving
+it straight from your processing pipeline, the previous process can fit your needs. 
+
+Nonetheless, if you already have the QC images in a particular location of `HOST`
+(like assigned drives or spaces inside a computer cluster) where moving the data is not really
+an option, having to copy it (and thus duplicating) it can be really unpractical. 
+
+For these particular cases, this third method, where you link existing directories in `HOST` 
+as volumes inside Docker might be the best option.
+Although it can be pretty convenient to have your datasets loaded this way, 
+because it consists of essentialy recreating the Docker services with a modified configuration,
+this method is quite technical and should only be performed by the administrator.
+
+## Compose override
+
+The first step is to mount the directory containing the data as a volume inside the container.
+For this, the administrator has to override the original compose YAML file. 
+In the Qrater repository, there is a file called `compose.override.yaml.template` that you can edit.
+To add a new directory, you will append a line with the absolute path to the original data
+(`/vault/prevad_qc` in this case) and mount it to 
+`/home/qrater/app/static/datasets/preloaded/<DATASET_NAME>` in the template.
+After putting in all of the datasets to mount, save it without the `.template` suffix.
+
+![composeOverride](images/load_compose.png?raw=true)
+
+## Rebuild the Flask service
+
+Now that the override to the compose YAML file is changed and saved, you have to recreate the Flask service.
+
+```
+# From within Qrater installed repository, run:
+docker-compose up --no-deps --detach flask
+```
+This command will recreate *only* the flask service (the one that contains Qrater) with the new configuration.
+It will take around 2-3s and should not interrupt the application.
+
+## Loading the data
+
+Once the service has been recreated, Qrater should be able to locate the files and you can load the dataset
+as if you had copied them yourself in the "Load Dataset" menu.
+
+![loadPreloaded](images/load.png?raw=true)
