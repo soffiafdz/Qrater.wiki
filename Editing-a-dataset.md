@@ -1,0 +1,88 @@
+Once a dataset has been created and filled with images to QC, the rater might want to do some modifications to it.
+
+# Edit menu
+
+![editMenu](edit.png?raw=true)
+
+The third link of the "Datasets" dropdown menu in the navigator will redirect to this page.
+Here, the rater can modify the datasets to which they have access.
+
+The changes that can be done to a dataset are:
+- Rename it
+- Add sorting/filtering information
+- Change its privacy settings
+- Add more images
+- Delete it
+
+# Selecting a dataset
+
+Before making any changes, the first step is to specify which dataset you are going to edit.
+Clicking the select form at the top of the page will display the datasets to which you have access,
+and thus can edit. 
+
+![editSelect](images/edit_select.png?raw=true)
+
+Specifically, these are:
+* Open datasets
+* Datasets you have created
+* Datasets where the creator has granted you access
+
+# Renaming
+
+The first field of the edit menu is where you can declare a new name for the dataset.
+If you are changing the dataset's name, just write it in.
+
+![editRename](images/edit_rename.png?raw=true)
+
+You can press the update button if this is the only change that you are going to do.
+
+![editRenameAfter](images/edit_rename_after.png?raw=true)
+
+Leaving this form empty will leave the dataset's name unchanged.
+
+# Labels
+
+Sometimes when doing QC it can be useful to only review a certain subset of the images,
+specifically when one is working on datasets of thousands of images. 
+Parsing through only the images of a specific participant, seeing all of the baseline scans,
+or just wanting to review a specific kind of QC image,
+all of these can be done by adding labels to the dataset.
+
+This extra information can be extracted from the name of the image or
+if the dataset was preloaded and the images are organized in directories,
+the name of a parent directory with the use of [Javascript RegEx (Regular Expressions)](https://regexr.com/). 
+On each of the label forms, after putting in a RegEx, clicking on the button on the right will test it on
+a subset of the images and show you the potential results. 
+
+## Image Type
+
+The first label field is used for the type of QC image.
+When working with MRI, it is not unusual to have datasets comprised of multiple sequences from the same subject
+(e.g. T1w + BOLD or T1w + T2 + FLAIR).
+Even when working on a single type of image, processing pipelines can also output several different kinds of images
+(segmentation, classification, registration, etc.).
+This field can be used to categorize images by these distinctions.
+
+In the following example, the image type is being extracted from the name of the image: all the characters between `qc_` and
+the first occurrence of `_` followed by a digit.
+
+INCLUDE EDITED IMAGE OF LABEL
+
+## Subject
+
+A very common label that will be present in most datasets is the subject label.
+It is extremely common to work with data from more than one participant. 
+In the example, the subject is extracted as a string consisting of a XX digits following the `sub-` prefix.
+
+INCLUDE EDITED IMAGE OF LABEL
+
+## Session
+
+## Cohort
+
+# Privacy
+
+# Add more images
+
+# Delete
+
