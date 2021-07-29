@@ -2,7 +2,7 @@ Once a dataset has been created and filled with images to QC, the rater might wa
 
 # Edit menu
 
-![editMenu](edit.png?raw=true)
+![editMenu](images/edit.png?raw=true)
 
 The third link of the "Datasets" dropdown menu in the navigator will redirect to this page.
 Here, the rater can modify the datasets to which they have access.
