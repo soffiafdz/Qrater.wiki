@@ -135,10 +135,10 @@ If you are loading your data to Qrater's `HOST` by copying it from an external d
 it straight from your processing pipeline, the previous process can fit your needs. 
 
 Nonetheless, if you already have the QC images in a particular location of `HOST`
-(like assigned drives or spaces inside a computer cluster) where moving the data is not really
-an option, having to copy it (and thus duplicating) it can be really unpractical. 
+(like assigned drives or spaces inside a computer cluster) where moving the data is not
+an option, having to copy it (and thus duplicating) it can be very unpractical. 
 
-For these particular cases, this third method, where you link existing directories in `HOST` 
+For these particular cases, this third method where you link existing directories in `HOST` 
 as volumes inside Docker might be the best option.
 Although it can be pretty convenient to have your datasets loaded this way, 
 because it consists of essentialy recreating the Docker services with a modified configuration,
