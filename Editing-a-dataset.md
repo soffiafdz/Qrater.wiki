@@ -78,7 +78,13 @@ INCLUDE EDITED IMAGE OF LABEL
 
 ## Session
 
+Similar to filtering all the images from the same subjects, the session information allows to subset the images of a single timepoint (e.g. baseline).
+For this example, the session information comes from a string of ...
+
 ## Cohort
+
+Other times, there might be other kind of information that can be used for grouping the images.
+This field might be useful when dealing with images from different scanning locations, different scanners, or different grouping label (e.g. healthy controls vs clinical sample).
 
 # Privacy
 
