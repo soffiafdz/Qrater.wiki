@@ -114,8 +114,55 @@ only after `/`.
 ![editLabelCohorth](images/edit_cohort_label.png?raw=true)
 
 # Privacy
+It is possible to change the privacy of a dataset that has already been
+updated. Whether it is to close a dataset that was uploaded as public, or
+open up a private dataset (if the rater has access to it, of course), this
+can be done from this menu by clicking the lock button.
+
+Next to the lock button, there is a dropdown menu to toggle the access to
+other raters. **The creator of the dataset can't be denied access to their
+own dataset.**
+
+![editPrivacy](images/private_allowed_access.png?raw=true)
 
 # Add more images
+The last menu of this window is for uploading more images from the local
+computer into the current dataset. Several images can be uploaded at the
+same time, but with the same size restrictions mentioned in [link to
+upload page].
+
+![editAdd](images/edit_add.png?raw=true)
+
+For loading more images that are already located in the `HOST`
+computer/server, use the [link to load page].
 
 # Delete
+Next to the 'Update' button, there is a red 'Delete' button from where the
+dataset can be erased from Qrater. Clicking the button will show
+a confirmation window warning the rater that deleting the dataset will also
+affect any other rater that has rated it.
 
+![editDelete](images/delete_options.png?raw=true)
+
+There are three ways to **delete** a dataset:
+* Delete only the ratings, but keep the dataset
+* Delete the record of the dataset (images and ratings) but keep the files
+* Delete everything (ratings, images and files)
+
+## Delete ratings
+This option is displayed in the detailed menu.
+All of the recorded ratings will be erased, but the images and their
+metadata will stay the same.
+
+## Delete dataset
+This is the default option. Clicking the 'Delete Dataset' part of the
+confirmation button will trigger this action. The ratings and images will
+be removed from Qrater. Nonetheless, the uploaded files will keep on the
+backend of Qrater. The dataset then can be restored later by the
+administrator by moving the images into the pre-loaded directory.
+
+## Delete everything
+This is the most extreme option. Besides removing the ratings and images
+from the MySQL database, the files will also be permanently deleted. This
+only applies to the data uploaded by the raters. The files that were
+preloaded or linked have to be manually removed by the administrator.
