@@ -59,7 +59,7 @@ those files.** Keep This in mind before loading sensible data.
 This time the notification will state that the recently created dataset is __private__,
 and a special icon will appear next to its name.
 Only the creator will have access to view and rate these images.
-[You can add more allowed viewers in the edit menu].
+You can [add more allowed viewers](Editing-a-dataset#privacy) later in the edit menu.
 
 ![uploadPrivateProgress](images/upload_private_progress.png?raw=true)
 
@@ -106,7 +106,7 @@ or other relevant information.
 
 Qrater will treat the parent directory under `datasets` as the whole dataset and
 will walk through all the subdirectories to read the available images.
-[This can be useful for later loading filtering information].
+This can be useful for [setting up filtering information](Editing-a-dataset#labels).
 
 ![loadOther](images/load_other.png?raw=true)
 
@@ -119,7 +119,7 @@ has been created and the progress bar of the loading.
 ## Private datasets
 
 By default, all loaded datasets will be created as __open__. 
-You can [change them to private in the edit menu].
+You can [change them to private](Editing-a-dataset#privacy) later.
 
 For security reasons, if other raters try to load a dataset that has been loaded as
 private, they will be shown a legend that the dataset has been already loaded and
