@@ -40,9 +40,9 @@ There is a limit of uploads of 1 GB. If your dataset is big enough that
 the size of its images surpasses this limit you won't be able to upload
 all of its images in this menu.
 
-You can [add more images](Editing-a-dataset.md#add-more-images) at a later
+You can [add more images](Editing-a-dataset#add-more-images) at a later
 point or, if you have access,
-[preload them from within `HOST`](#preloading-images).
+[preload them](#preloading-images) from within `HOST`.
 
 ## Private datasets
 
