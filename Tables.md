@@ -26,7 +26,7 @@ Clicking on any value of this columns will open up a [link to] rating window
 filtering for only the images that share that specific value.
 The name of the image opens a rating window to only that specific image.
 
-#Visibility
+# Visibility
 Above the table on the left side, you can manage the Visibility options of the
 table.
 
