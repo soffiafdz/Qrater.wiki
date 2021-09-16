@@ -23,8 +23,9 @@ a new dataset.
 
 In this menu you can select a name for your new dataset (this name must
 be unique), specify if it's going to be open or private and upload the
-images that it will contain. Qrater support `.png` and `.jpg` image
-files.
+images that it will contain. 
+
+Qrater supports `.png` and `.jpg` image files.
 
 ![uploadMenu](images/upload.png?raw=true)
 
@@ -37,9 +38,11 @@ dashboard.
 
 There is a limit of uploads of 1 GB. If your dataset is big enough that
 the size of its images surpasses this limit you won't be able to upload
-all of its images in this menu. You can [add more images in the edit
-menu] at a later point or, if you have access, preload them from within
-`HOST`.
+all of its images in this menu.
+
+You can [add more images](Editing-a-dataset.md#add-more-images) at a later
+point or, if you have access,
+[preload them from within `HOST`](#preloading-images).
 
 ## Private datasets
 
