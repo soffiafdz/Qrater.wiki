@@ -167,4 +167,4 @@ docker-compose up --detach
 After this, Qrater will be up and running on port `8080` of `HOST`
 ready to be accessed from the browser.
 
-[[images/welcome_cropped.png]]
+![Welcome](images/welcome_cropped.png?raw=true)
