@@ -3,7 +3,7 @@ to export and import ratings.
 
 ![ratingsMenu](images/export_import.png?raw=true)
 
-#Export
+# Export
 
 The export menu allows the rater to download a file with the record of all
 the ratings of a specific dataset.
@@ -15,6 +15,6 @@ the ratings of a specific dataset.
 - Rater(s): Include all or only your ratings
 - Fields to include: Toggle what information to include in the report
 
-#Import
+# Import
 
 TO BE IMPLEMENTED.
