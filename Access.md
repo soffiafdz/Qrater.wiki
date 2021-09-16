@@ -1,7 +1,7 @@
 Once the Docker services have been set-up and are running,
 Qrater is ready to be accessed and used in port `8080` of `HOST`.
 
-![LandingPage](images/welcome_cropped.png?raw=true)
+![LandingPage](images/welcome_login.png?raw=true)
 
 # Local access
 
