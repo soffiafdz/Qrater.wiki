@@ -9,7 +9,7 @@ The first step after setting up and accessing Qrater is to create an account.
 If no datasets have been loaded to Qrater, when opening it, a 'Welcome'
 landing page will invite the Rater to log in or **create an account**.
 
-![LandingPage](images/welcome_cropped.png?raw=true)
+![LandingPage](images/welcome_login.png?raw=true)
 
 When there are already datasets loaded in, a new rater can also access the
 **Registration** page by first accessing the **Log in** page with the
@@ -47,7 +47,7 @@ corner of the window.
 
 Passwords can be forgotten.
 One of the features that are possible by
-[setting up an e-mail account for Qrater]
+[setting up an e-mail account for Qrater](Installation#set-up)
 is the possibility for raters to reset their password after it has been
 forgotten.
 
