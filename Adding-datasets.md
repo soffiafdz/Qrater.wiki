@@ -98,7 +98,7 @@ ls
 
 ![loadOptions](images/load_menu_options.png?raw=true)
 
-Sometimes, it is useful to have yout images separated into distinct;
+Sometimes, it is useful to have your images separated into distinct
 subdirectories to differentiate scanning locations, cohorts, sessions,
 or other relevant information.
 
