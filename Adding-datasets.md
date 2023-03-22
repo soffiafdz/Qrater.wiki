@@ -129,11 +129,10 @@ won't be allowed to continue.
 
 # Linking existing data
 
-Qrater was born due to the necessity of doing QC on literal hundreds of thousands of images.
+Qrater was born due to the necessity of doing QC on hundreds of thousands of images.
 Although the SQL dataset and jQuery DataTables seems to be able to support this amount
-of data without crashing or being extremely slow.
-
-When dealing with these many images, uploading in separate batches is completely unreasonable.
+of data without crashing or being extremely slow,
+when dealing with these many images, uploading in separate batches is completely unreasonable.
 If you are loading your data to Qrater's `HOST` by copying it from an external drive or moving
 it straight from your processing pipeline, the previous process can fit your needs. 
 
