@@ -53,8 +53,8 @@ access, you have the option to upload your dataset as __private__.
 
 NOTE: The uploaded images are still going to be saved into the repository
 where Qrater is contained. This means that **the administrator
-(and any user who have access to this location) will still be able to view
-those files.** Keep This in mind before loading sensible data. 
+(and any user who has access to this location) will still be able to view
+those files.** Keep this in mind before loading sensible data. 
 
 This time the notification will state that the recently created dataset is __private__,
 and a special icon will appear next to its name.
